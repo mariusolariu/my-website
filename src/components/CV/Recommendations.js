@@ -9,7 +9,7 @@ const Recommendations = ({ recommendations }) => (
         <Row type="flex" justify="space-around" key={i} className="text-lg">
           <Divider orientation="left" className={i === 0 && 'mt-0'} />
           <Col span={5}>
-            <h3 className="mb-0">{rec.name}</h3>
+            <h3 className="mb-0"><a href={rec.linkedin}>{rec.name}</a></h3>
             <p>{rec.jobTitle}</p>
             <Avatar
               icon={<img src={`/people/${rec.photo}`} />}

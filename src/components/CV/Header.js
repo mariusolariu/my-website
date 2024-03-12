@@ -6,6 +6,7 @@ const Header = ({ header }) => (
     <Col span={23} className="text-lg">
       <h2 className="text-3xl">{header.name}</h2>
       <span className="text-2xl">{header.position}</span>
+      <div className="text-2xl">{header.bcs}</div>
       <div className="text-2xl">{header.location}</div>
       <>
         {header.contacts.map(contact => (
